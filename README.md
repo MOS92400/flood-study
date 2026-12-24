@@ -1,5 +1,8 @@
 # Flood study
 
+[![tests](https://github.com/MOS92400/flood-study/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/flood-study/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A desert city floods every few years. This project does the calculation behind a flood
 protection plan: how much rain falls in the worst storm, how much of it runs off the rock,
 how big the flood gets, and what a dam or a channel would have to handle.
@@ -42,4 +45,14 @@ One catchment, one soil type, a triangular hydrograph, no channel routing and no
 during the storm beyond the curve number. A real study uses WMS and HEC-HMS on a real
 elevation model. The numbers here are invented. Nothing here should be built from.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Hydrology and water resources.
+Written in plain Python with no dependencies, so it runs anywhere Python runs.
+
+**Keywords:** hydrology, flood protection, Gumbel distribution, return period, curve number, SCS runoff, unit hydrograph, Manning equation, civil engineering, water resources.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
